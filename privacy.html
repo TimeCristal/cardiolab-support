@@ -121,7 +121,7 @@
 
     <h2>Privacy Policy</h2>
 
-    <p>Last updated: December 2, 2026</p>
+    <p>Last updated: December 3, 2026</p>
 
     <h3>1. Introduction</h3>
 
@@ -143,8 +143,9 @@
     </p>
 
     <p>
-        The current demonstration environment uses synthetic
-        patient data.
+        The current demonstration environment uses exclusively
+        synthetic patient data and does not contain real
+        patient medical records.
     </p>
 
     <p>
@@ -174,8 +175,14 @@
 
     <p>
         Communication with the configured server uses HTTPS.
-        The current demonstration environment also uses
-        Tailscale for private network connectivity.
+        The current demonstration environment uses Tailscale
+        Funnel to provide publicly reachable encrypted
+        network connectivity.
+    </p>
+
+    <p>
+        Access to protected application resources remains
+        subject to API authentication.
     </p>
 
     <p>
@@ -192,6 +199,47 @@
     </p>
 
     <p>
+        The demonstration server automatically generates
+        technical access and diagnostic logs when the
+        application communicates with the server.
+    </p>
+
+    <p>
+        These logs may include:
+    </p>
+
+    <ul>
+        <li>Internet Protocol (IP) addresses;</li>
+        <li>Dates and times of requests;</li>
+        <li>Requested API endpoints and resource identifiers;</li>
+        <li>HTTP request methods and response status codes;</li>
+        <li>Technical error and diagnostic information.</li>
+    </ul>
+
+    <p>
+        This information is processed for application
+        functionality, network security, troubleshooting,
+        prevention of unauthorized access and abuse,
+        and maintenance of service availability.
+    </p>
+
+    <p>
+        Where the General Data Protection Regulation (GDPR)
+        applies, the intended legal basis for processing
+        technical logs is the legitimate interest in
+        maintaining a secure and reliable service,
+        pursuant to Article 6(1)(f) of the GDPR,
+        subject to the applicable balancing requirements.
+    </p>
+
+    <p>
+        Technical logs are retained according to server
+        logging and rotation policies. Retention periods
+        may vary between logging systems and according
+        to operational and security requirements.
+    </p>
+
+    <p>
         Storage, retention and deletion arrangements for real
         patient information must be established for each
         authorized clinical deployment.
@@ -200,16 +248,32 @@
     <h3>7. Advertising and Tracking</h3>
 
     <p>
-        CardioLab is not intended to use patient information
-        for advertising, commercial profiling or marketing.
+        CardioLab does not use technical access logs
+        or medical information for advertising,
+        commercial profiling or marketing.
+    </p>
+
+    <p>
+        Technical information is not used for advertising
+        tracking or shared with data brokers for such purposes.
     </p>
 
     <h3>8. Third-Party Services</h3>
 
     <p>
-        CardioLab may rely on Apple platform services,
-        server hosting and private network connectivity
-        to provide its functionality.
+        CardioLab may rely on third-party infrastructure
+        and platform services to provide its functionality.
+    </p>
+
+    <p>
+        The current demonstration server is hosted using
+        Hetzner infrastructure. Network connectivity
+        is provided through Tailscale.
+    </p>
+
+    <p>
+        Apple platform services provide system authentication
+        and secure credential storage on compatible devices.
     </p>
 
     <p>
@@ -228,14 +292,21 @@
     </p>
 
     <p>
+        Individuals may also have the right to lodge
+        a complaint with the competent data protection
+        supervisory authority.
+    </p>
+
+    <p>
         Requests concerning medical records should normally
         be directed to the responsible healthcare organization
         or applicable data controller.
     </p>
 
     <p>
-        Requests concerning application support and privacy
-        may be submitted using the contact address below.
+        Requests concerning technical logs, application
+        support and privacy may be submitted using
+        the contact address below.
     </p>
 
     <h3>10. Security</h3>
@@ -286,7 +357,7 @@
 
     <h2>Политика за поверителност</h2>
 
-    <p>Последна актуализация: 2 декември 2026 г.</p>
+    <p>Последна актуализация: 3 декември 2026 г.</p>
 
     <h3>1. Въведение</h3>
 
@@ -311,7 +382,8 @@
 
     <p>
         Настоящата демонстрационна среда използва
-        синтетични пациентски данни.
+        единствено синтетични пациентски данни и не
+        съдържа реална медицинска документация на пациенти.
     </p>
 
     <p>
@@ -342,7 +414,13 @@
     <p>
         Комуникацията със сървъра се осъществява чрез HTTPS.
         Настоящата демонстрационна среда използва
-        допълнително Tailscale за частна мрежова свързаност.
+        Tailscale Funnel за осигуряване на публично
+        достъпна криптирана мрежова свързаност.
+    </p>
+
+    <p>
+        Достъпът до защитените ресурси на приложението
+        продължава да изисква API автентикация.
     </p>
 
     <p>
@@ -359,6 +437,52 @@
     </p>
 
     <p>
+        Демонстрационният сървър автоматично създава
+        технически журнали за достъп и диагностика
+        при комуникация с приложението.
+    </p>
+
+    <p>
+        Тези журнали могат да съдържат:
+    </p>
+
+    <ul>
+        <li>IP адреси;</li>
+        <li>Дата и час на заявките;</li>
+        <li>Заявени API ресурси и техните идентификатори;</li>
+        <li>HTTP методи и кодове на отговорите;</li>
+        <li>Информация за технически грешки и диагностика.</li>
+    </ul>
+
+    <p>
+        Тази информация се обработва за осигуряване
+        на функционалността на приложението, мрежова
+        сигурност, техническа диагностика, предотвратяване
+        на неоторизиран достъп и злоупотреби, както и
+        поддържане на достъпността на услугата.
+    </p>
+
+    <p>
+        Когато Общият регламент относно защитата на
+        данните (ОРЗД) е приложим, предвиденото правно
+        основание за обработването на техническите
+        журнали е легитимният интерес от поддържане
+        на сигурна и надеждна услуга съгласно
+        член 6, параграф 1, буква „е“ от ОРЗД,
+        при спазване на приложимите изисквания
+        за балансиране на интересите.
+    </p>
+
+    <p>
+        Техническите журнали се съхраняват съгласно
+        политиките за регистриране и ротация на
+        сървърните записи. Сроковете могат да се
+        различават между отделните системи за
+        регистриране и според оперативните
+        изисквания и необходимостта от сигурност.
+    </p>
+
+    <p>
         Условията за съхранение, сроковете и изтриването
         на реални пациентски данни трябва да бъдат определени
         за всяко разрешено клинично внедряване.
@@ -367,17 +491,35 @@
     <h3>7. Реклама и проследяване</h3>
 
     <p>
-        CardioLab не е предназначено да използва пациентска
-        информация за реклама, търговско профилиране
-        или маркетингови цели.
+        CardioLab не използва техническите журнали
+        или медицинската информация за реклама,
+        търговско профилиране или маркетингови цели.
+    </p>
+
+    <p>
+        Техническата информация не се използва
+        за рекламно проследяване и не се предоставя
+        на брокери на данни за такива цели.
     </p>
 
     <h3>8. Услуги на трети страни</h3>
 
     <p>
         За функционирането си CardioLab може да използва
-        системни услуги на Apple, сървърен хостинг
-        и услуги за частна мрежова свързаност.
+        инфраструктурни и платформени услуги
+        на трети страни.
+    </p>
+
+    <p>
+        Настоящият демонстрационен сървър се хоства
+        чрез инфраструктурата на Hetzner.
+        Мрежовата свързаност се осигурява чрез Tailscale.
+    </p>
+
+    <p>
+        Системните услуги на Apple осигуряват
+        автентикация и защитено съхранение на
+        данните за достъп на съвместимите устройства.
     </p>
 
     <p>
@@ -399,6 +541,12 @@
     </p>
 
     <p>
+        Физическите лица могат също да имат право
+        да подадат жалба до компетентния надзорен
+        орган за защита на личните данни.
+    </p>
+
+    <p>
         Исканията относно медицинската документация
         следва по правило да бъдат отправяни към
         отговорното лечебно заведение или съответния
@@ -406,8 +554,10 @@
     </p>
 
     <p>
-        Въпроси относно приложението и поверителността
-        могат да бъдат изпращани на посочения по-долу адрес.
+        Въпроси относно техническите журнали,
+        приложението, поддръжката и поверителността
+        могат да бъдат изпращани на посочения
+        по-долу адрес.
     </p>
 
     <h3>10. Сигурност</h3>
